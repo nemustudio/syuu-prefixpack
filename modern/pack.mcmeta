@@ -1,0 +1,10 @@
+{
+  "pack": {
+    "pack_format": 9,
+    "description": "SyuuNet prefix pack 1.19+",
+    "supported_formats": {
+      "min_inclusive": 9,
+      "max_inclusive": 999
+    }
+  }
+}

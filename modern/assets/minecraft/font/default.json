@@ -1,0 +1,205 @@
+{
+  "providers": [
+    {
+      "type": "space",
+      "advances": {
+        "\u1206": 0,
+        "\u1205": 0,
+        "\u1203": 0,
+        "\u122a": 0,
+        "\u1204": 0,
+        "\u1209": 0,
+        "\u1208": 0,
+        "\u120a": 0,
+        "\u120b": 0,
+        "\u1238": 0,
+        "\u1230": 0,
+        "\u120c": 0,
+        "\u123b": 0,
+        "\u1233": 0,
+        "\u123d": 0,
+        "\u1219": 0,
+        "\u1235": 0,
+        "\u123e": 0,
+        "\u1236": 0,
+        "\u1268": 0,
+        "\u120f": 0,
+        "\u121d": 0,
+        "\u1260": 0,
+        "\u126b": 0,
+        "\u124a": 0,
+        "\u125a": 0,
+        "\u126e": 0,
+        "\u12b9": 0,
+        "\u12ba": 0,
+        "\u1263": 0,
+        "\u1293": 0,
+        "\u12bc": 0,
+        "\u12c4": 0,
+        "\u1266": 0,
+        "\u1297": 0,
+        "\u12c9": 0,
+        "\u12cd": 0,
+        "\u1328": 0,
+        "\u12a7": 0,
+        "\u1383": 0,
+        "\u3400": 0,
+        "\u12a8": 0,
+        "\u1291": 0,
+        "\u12ab": 0,
+        "\u1292": 0,
+        "\u12ad": 0,
+        "\u12a0": 0,
+        "\u12ae": 0,
+        "\u12a3": 0,
+        "\u12d3": 0,
+        "\u12a5": 0,
+        "\u12f6": 0
+      }
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/syuu_badge_owner.png",
+      "height": 8,
+      "ascent": 7,
+      "chars": [
+        "\u1210"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/syuu_badge_admin.png",
+      "height": 8,
+      "ascent": 7,
+      "chars": [
+        "\u1213"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/syuu_badge_dev.png",
+      "height": 8,
+      "ascent": 7,
+      "chars": [
+        "\u1215"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/syuu_badge_kami.png",
+      "height": 8,
+      "ascent": 7,
+      "chars": [
+        "\u1216"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/syuu_badge_manager.png",
+      "height": 8,
+      "ascent": 7,
+      "chars": [
+        "\u1207"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/syuu_badge_mod.png",
+      "height": 8,
+      "ascent": 7,
+      "chars": [
+        "\u1211"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/syuu_badge_jrmod.png",
+      "height": 8,
+      "ascent": 7,
+      "chars": [
+        "\u1220"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/syuu_badge_helper.png",
+      "height": 8,
+      "ascent": 7,
+      "chars": [
+        "\u1223"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/syuu_badge_builder.png",
+      "height": 8,
+      "ascent": 7,
+      "chars": [
+        "\u1225"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/syuu_badge_creator.png",
+      "height": 8,
+      "ascent": 7,
+      "chars": [
+        "\u1226"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/syuu_badge_bilibili.png",
+      "height": 8,
+      "ascent": 7,
+      "chars": [
+        "\u1229"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/syuu_badge_tiktok.png",
+      "height": 8,
+      "ascent": 7,
+      "chars": [
+        "\u122c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/syuu_badge_vip.png",
+      "height": 8,
+      "ascent": 7,
+      "chars": [
+        "\u122e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/syuu_badge_donor.png",
+      "height": 8,
+      "ascent": 7,
+      "chars": [
+        "\u1234"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/syuu_badge_sup.png",
+      "height": 8,
+      "ascent": 7,
+      "chars": [
+        "\u1237"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/syuu_badge_reg.png",
+      "height": 8,
+      "ascent": 7,
+      "chars": [
+        "\u1240"
+      ]
+    }
+  ]
+}
