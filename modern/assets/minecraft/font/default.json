@@ -54,7 +54,11 @@
         "\u12a3": 0,
         "\u12d3": 0,
         "\u12a5": 0,
-        "\u12f6": 0
+        "\u12f6": 0,
+        "\u156e": 0,
+        "\u164f": 0,
+        "\u15f7": 0,
+        "\u241e": 0
       }
     },
     {
@@ -199,6 +203,15 @@
       "ascent": 7,
       "chars": [
         "\u1240"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/syuu_badge_member.png",
+      "height": 8,
+      "ascent": 7,
+      "chars": [
+        "\u24dc"
       ]
     }
   ]
